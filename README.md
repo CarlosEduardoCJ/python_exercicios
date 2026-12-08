@@ -1,6 +1,6 @@
-# Exercícios de Python
+# python_exercicios
 
-Meus exercícios do curso de Python (estilo "Curso em Vídeo"), organizados por mundo.
+Exercícios de estudo em Python, feitos durante o meu aprendizado em programação (curso no estilo "Curso em Vídeo", organizados por mundo).
 
 ## Estrutura
 
